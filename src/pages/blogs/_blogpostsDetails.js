@@ -3,22 +3,40 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.blogpostsDetails = void 0;
 exports.blogpostsDetails = [
     {
+        url: "https://notebook.link/blog/git2cpp/",
+        title: "Git in the JupyterLite Terminal",
+        image: "/img/blogposts/resized-images/Git2Cpp.png",
+        summary: "git2cpp, a git CLI compiled to WebAssembly, brings clone, branch, commit and push to the JupyterLite terminal, entirely in the browser.",
+        date: "2026-11-30",
+        authors: "Ian Thomas, Sandrine Pataut, Johan Mabille",
+        imageID: "blogpost-image-171"
+    },
+    {
+        url: "https://notebook.link/blog/train-in-your-tab/",
+        title: "Train in Your Tab: PyTorch, JAX and ML Compilers in the Browser",
+        image: "/img/blogposts/resized-images/TorchWASM.png",
+        summary: "Train ML models right in your browser tab, no install, no GPU cluster, no setup: just open a link and run.",
+        date: "2026-11-23",
+        authors: "Anutosh Bhat",
+        imageID: "blogpost-image-170"
+    },
+    {
         url: "https://notebook.link/blog/learning-with-robots-in-jupyter/",
         title: "Learning with Robots in Jupyter",
         image: "/img/blogposts/resized-images/MoveHub.png",
         summary: "What could be more rewarding for an aspiring programmer than watching their code come to life in a robot?",
         date: "2026-11-06",
         authors: "Florence Haudin, Sylvain Corlay",
-        imageID: "blogpost-image-170"
+        imageID: "blogpost-image-169"
     },
     {
         url: "https://medium.com/@AntoineProuvost/when-parquet-levels-are-bitmaps-d8a00320abb5",
-        title: "When Parquet levels are bitmaps",
+        title: "When Parquet Levels Are Bitmaps",
         image: "/img/blogposts/resized-images/Parquet-Bitmaps.png",
         summary: "The next release of Apache Arrow C++ and PyArrow will see up to 20% speedup in reading whole Parquet files thanks to an optimization of flat optional column decoding.",
         date: "2026-10-30",
         authors: "Antoine Prouvost",
-        imageID: "blogpost-image-169"
+        imageID: "blogpost-image-168"
     },
     {
         url: "https://notebook.link/blog/dyno-in-the-browser",
@@ -27,7 +45,7 @@ exports.blogpostsDetails = [
         summary: "With Notebook.link Dyno can now be used without installing anything at all.",
         date: "2026-10-15",
         authors: "Pablo Winant",
-        imageID: "blogpost-image-168"
+        imageID: "blogpost-image-167"
     },
     {
         url: "https://notebook.link/blog/news-october-2026",
@@ -36,7 +54,7 @@ exports.blogpostsDetails = [
         summary: "We have been working on making the Notebook.link JupyterLite experience faster, more powerful, and easier to use.",
         date: "2026-10-12",
         authors: "QuantStack",
-        imageID: "blogpost-image-167"
+        imageID: "blogpost-image-166"
     },
     {
         url: "https://emscripten-forge.org/blog/posts/r_shiny.html",
@@ -45,7 +63,7 @@ exports.blogpostsDetails = [
         summary: "We are excited to announce the integration of Shiny with emscripten-forge, enabling fully-static Shiny dashboards that run entirely in the browser!",
         date: "2026-10-09",
         authors: "Isabel Paredes",
-        imageID: "blogpost-image-166"
+        imageID: "blogpost-image-165"
     },
     {
         url: "https://emscripten-forge.org/blog/posts/reticulate.html",
