@@ -169,8 +169,7 @@ function HomeContent() {
         <p className={styles.aboutQS_text}>
           QuantStack was founded in 2016. Today we operate as a collective of about 30 engineers
           contributing remotely or from our office in Paris to the global open-source stack and
-          to our clients' projects. Many of us have PhD-level research experience or deep
-          engineering backgrounds. Our team combines decades of senior experience with the fresh
+          to our clients' projects. Many of us deep engineering backgrounds, some have PhD-level research experience. Our team combines decades of senior experience with the fresh
           creativity and energy from more recent contributors.
         </p>
         <div className={styles.learn_more_button_container}>

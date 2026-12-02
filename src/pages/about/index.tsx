@@ -55,7 +55,7 @@ export function AboutContent() {
       <Section>
         <h2>Meet the <span className="highlight">team</span></h2>
         <div className={styles.team_description}>
-          Many of us have PhDs, deep engineering or open source maintenance backgrounds. We operate as a collective of contributors — everyone on the team ships code to the projects we maintain. No passengers.
+          Many of us have deep engineering or open source maintenance backgrounds, some of us have PhDs. We operate as a collective of contributors — everyone on the team ships code to the projects we maintain. No passengers.
         </div>
         {[
           { label: "The leadership team", members: teams.leadershipTeam },
