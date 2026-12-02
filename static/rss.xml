@@ -4,13 +4,144 @@
         <description><![CDATA[RSS feed for QuantStack website blog page]]></description>
         <link>https://quantstack.net</link>
         <generator>RSS for Node</generator>
-<<<<<<< HEAD
-        <lastBuildDate>Fri, 10 Jul 2026 11:54:34 GMT</lastBuildDate>
-=======
-        <lastBuildDate>Fri, 07 Aug 2026 10:17:06 GMT</lastBuildDate>
->>>>>>> 8280fd0 (Add new jupyter distinguished contributors.)
+        <lastBuildDate>Wed, 02 Dec 2026 09:34:35 GMT</lastBuildDate>
         <atom:link href="https://quantstack.net/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[en]]></language>
+        <item>
+            <title><![CDATA[Git in the JupyterLite Terminal]]></title>
+            <description><![CDATA[git2cpp, a git CLI compiled to WebAssembly, brings clone, branch, commit and push to the JupyterLite terminal, entirely in the browser.]]></description>
+            <link>https://notebook.link/blog/git2cpp/</link>
+            <guid isPermaLink="true">https://notebook.link/blog/git2cpp/</guid>
+            <dc:creator><![CDATA[Ian Thomas, Sandrine Pataut, Johan Mabille]]></dc:creator>
+            <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://quantstack.net/img/blogposts/resized-images/Git2Cpp.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Train in Your Tab: PyTorch, JAX and ML Compilers in the Browser]]></title>
+            <description><![CDATA[Train ML models right in your browser tab, no install, no GPU cluster, no setup: just open a link and run.]]></description>
+            <link>https://notebook.link/blog/train-in-your-tab/</link>
+            <guid isPermaLink="true">https://notebook.link/blog/train-in-your-tab/</guid>
+            <dc:creator><![CDATA[Anutosh Bhat]]></dc:creator>
+            <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://quantstack.net/img/blogposts/resized-images/TorchWASM.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Learning with Robots in Jupyter]]></title>
+            <description><![CDATA[What could be more rewarding for an aspiring programmer than watching their code come to life in a robot?]]></description>
+            <link>https://notebook.link/blog/learning-with-robots-in-jupyter/</link>
+            <guid isPermaLink="true">https://notebook.link/blog/learning-with-robots-in-jupyter/</guid>
+            <dc:creator><![CDATA[Florence Haudin, Sylvain Corlay]]></dc:creator>
+            <pubDate>Fri, 06 Nov 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://quantstack.net/img/blogposts/resized-images/MoveHub.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[When Parquet Levels Are Bitmaps]]></title>
+            <description><![CDATA[The next release of Apache Arrow C++ and PyArrow will see up to 20% speedup in reading whole Parquet files thanks to an optimization of flat optional column decoding.]]></description>
+            <link>https://medium.com/@AntoineProuvost/when-parquet-levels-are-bitmaps-d8a00320abb5</link>
+            <guid isPermaLink="true">https://medium.com/@AntoineProuvost/when-parquet-levels-are-bitmaps-d8a00320abb5</guid>
+            <dc:creator><![CDATA[Antoine Prouvost]]></dc:creator>
+            <pubDate>Fri, 30 Oct 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://quantstack.net/img/blogposts/resized-images/Parquet-Bitmaps.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Dyno and Dyno Lab: Macroeconomic Models on Notebook.link]]></title>
+            <description><![CDATA[With Notebook.link Dyno can now be used without installing anything at all.]]></description>
+            <link>https://notebook.link/blog/dyno-in-the-browser</link>
+            <guid isPermaLink="true">https://notebook.link/blog/dyno-in-the-browser</guid>
+            <dc:creator><![CDATA[Pablo Winant]]></dc:creator>
+            <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://quantstack.net/img/blogposts/resized-images/DynoLite.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Notebook.link News — October 2026]]></title>
+            <description><![CDATA[We have been working on making the Notebook.link JupyterLite experience faster, more powerful, and easier to use.]]></description>
+            <link>https://notebook.link/blog/news-october-2026</link>
+            <guid isPermaLink="true">https://notebook.link/blog/news-october-2026</guid>
+            <dc:creator><![CDATA[QuantStack]]></dc:creator>
+            <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://quantstack.net/img/blogposts/resized-images/PyEmscripten.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Static Shiny Dashboards in the Browser with Emscripten-Forge]]></title>
+            <description><![CDATA[We are excited to announce the integration of Shiny with emscripten-forge, enabling fully-static Shiny dashboards that run entirely in the browser!]]></description>
+            <link>https://emscripten-forge.org/blog/posts/r_shiny.html</link>
+            <guid isPermaLink="true">https://emscripten-forge.org/blog/posts/r_shiny.html</guid>
+            <dc:creator><![CDATA[Isabel Paredes]]></dc:creator>
+            <pubDate>Fri, 09 Oct 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://quantstack.net/img/blogposts/resized-images/Shiny-Emscripten.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Mixed R and Python workflows in the browser with Emscripten-Forge]]></title>
+            <description><![CDATA[Today, we are thrilled to announce that the Reticulate R package is available in emscripten-forge, enabling users to call Python from R.]]></description>
+            <link>https://emscripten-forge.org/blog/posts/reticulate.html</link>
+            <guid isPermaLink="true">https://emscripten-forge.org/blog/posts/reticulate.html</guid>
+            <dc:creator><![CDATA[Thorsten Beier]]></dc:creator>
+            <pubDate>Wed, 07 Oct 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://quantstack.net/img/blogposts/resized-images/Reticulate.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Jupyter @ Compute! Paris 2026]]></title>
+            <description><![CDATA[Jupyter Takes Center Stage at Compute! Paris, Nov 25-26, 2026]]></description>
+            <link>https://blog.jupyter.org/posts/2026/jupyter-compute-paris-2026/</link>
+            <guid isPermaLink="true">https://blog.jupyter.org/posts/2026/jupyter-compute-paris-2026/</guid>
+            <dc:creator><![CDATA[Sylvain Corlay]]></dc:creator>
+            <pubDate>Mon, 05 Oct 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://quantstack.net/img/blogposts/resized-images/Compute-Paris.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[From Punch Cards to the Browser: Fortran Comes to JupyterLite]]></title>
+            <description><![CDATA[The LFortran kernel now runs entirely in your browser, with no installation and no server.]]></description>
+            <link>https://blog.jupyter.org/posts/2026/from-punch-cards-to-the-browser-fortran-comes-to-jupyterlite/</link>
+            <guid isPermaLink="true">https://blog.jupyter.org/posts/2026/from-punch-cards-to-the-browser-fortran-comes-to-jupyterlite/</guid>
+            <dc:creator><![CDATA[Anutosh Bhat, Ondřej Čertík]]></dc:creator>
+            <pubDate>Thu, 01 Oct 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://quantstack.net/img/blogposts/resized-images/Punch-Card.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[The last mile of a long road: faster NumPy in the browser]]></title>
+            <description><![CDATA[For a long time, running NumPy in the browser meant running it without an accelerated BLAS. Matrix multiplications fell back to plain loops (portable, but blind to cache and SIMD). That just changed. The Emscripten-forge NumPy package now links OpenBLAS in WebAssembly.]]></description>
+            <link>https://notebook.link/blog/the-last-mile-faster-numpy</link>
+            <guid isPermaLink="true">https://notebook.link/blog/the-last-mile-faster-numpy</guid>
+            <dc:creator><![CDATA[Julien Jerphanion, Ian Thomas, Matthias Meschede]]></dc:creator>
+            <pubDate>Tue, 15 Sep 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://quantstack.net/img/blogposts/resized-images/Emscripten-Forge.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Welcoming Pablo Winant as Scientific Advisor at QuantStack]]></title>
+            <description><![CDATA[We are thrilled to welcome Pablo Winant to QuantStack as a Scientific Advisor. Pablo joins us part-time while on a sabbatical year from his roles as a Professor at ESCP Business School and École Polytechnique.]]></description>
+            <link>/blogs/Pablo-Winant-Scientific-Advisor</link>
+            <guid isPermaLink="true">/blogs/Pablo-Winant-Scientific-Advisor</guid>
+            <dc:creator><![CDATA[Sylvain Corlay]]></dc:creator>
+            <pubDate>Fri, 04 Sep 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://quantstack.net/img/blogposts/resized-images/Pablo-Advisor.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[A Robotics Workbench for JupyterCAD]]></title>
+            <description><![CDATA[By leveraging JupyterCAD and JupyterLite, the entire toolchain from parametric CAD design to kinematic description is delivered as instant, zero-install workspace in the browser.]]></description>
+            <link>https://blog.jupyter.org/a-robotics-workbench-for-jupytercad-6eb498a22178</link>
+            <guid isPermaLink="true">https://blog.jupyter.org/a-robotics-workbench-for-jupytercad-6eb498a22178</guid>
+            <dc:creator><![CDATA[Yahia Heni]]></dc:creator>
+            <pubDate>Wed, 02 Sep 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://quantstack.net/img/blogposts/resized-images/Robotics-Workbench.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[A Decade of Open Source at QuantStack]]></title>
+            <description><![CDATA[Ten years ago, I founded QuantStack on a conviction: that we could build a sustainable business by supporting world-class open-source software to advance science. It was a bold bet. We had no outside funding, no guarantees—just the belief that…]]></description>
+            <link>/blogs/Decade-of-Open-Source</link>
+            <guid isPermaLink="true">/blogs/Decade-of-Open-Source</guid>
+            <dc:creator><![CDATA[Sylvain Corlay]]></dc:creator>
+            <pubDate>Mon, 17 Aug 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://quantstack.net/img/blogposts/resized-images/Decade-QuantStack.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Numba in the Browser: Unlocking a New Scientific Python Stack in JupyterLite]]></title>
+            <description><![CDATA[Today, we are excited to share the first working version of the Numba JIT compiler running entirely in the browser with JupyterLite and emscripten-forge!]]></description>
+            <link>https://notebook.link/blog/numba-in-the-browser</link>
+            <guid isPermaLink="true">https://notebook.link/blog/numba-in-the-browser</guid>
+            <dc:creator><![CDATA[Anutosh Bhat]]></dc:creator>
+            <pubDate>Tue, 11 Aug 2026 00:00:00 GMT</pubDate>
+            <enclosure url="https://quantstack.net/img/blogposts/resized-images/Numba-Browser.png" length="0" type="image/png"/>
+        </item>
         <item>
             <title><![CDATA[JupyterLite 0.8 is released! 🎉]]></title>
             <description><![CDATA[The new 0.8 release includes a number of new features, bug fixes, and enhancements. Highlights include a shareable REPL, a refreshed loading screen, file system reliability improvements, a terminal in the browser, and an update to JupyterLab 4.6 and Notebook 7.6.]]></description>
@@ -55,141 +186,6 @@
             <dc:creator><![CDATA[Julien Jerphanion]]></dc:creator>
             <pubDate>Wed, 29 Apr 2026 00:00:00 GMT</pubDate>
             <enclosure url="https://quantstack.net/img/blogposts/resized-images/Introducing-Mamba-2-6.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Introducing Sparrow-IPC: A modern C++ implementation of Arrow IPC]]></title>
-            <description><![CDATA[If you work in the world of data engineering, you are probably familiar with Apache Arrow — the universal columnar format and multi-language toolbox that has become the gold standard for fast in-memory analytics and data interchange.]]></description>
-            <link>https://medium.com/@QuantStack/introducing-sparrow-ipc-modern-c-20-arrow-ipc-e1690ae82b81</link>
-            <guid isPermaLink="true">https://medium.com/@QuantStack/introducing-sparrow-ipc-modern-c-20-arrow-ipc-e1690ae82b81</guid>
-            <dc:creator><![CDATA[Hind Montassif, Alexis Placet, Johan Mabille]]></dc:creator>
-            <pubDate>Sat, 04 Apr 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://quantstack.netimg/blogposts/resized-images/Introducing-Sparrow-IPC.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[How notebook.link Scales Without Backends]]></title>
-            <description><![CDATA[Notebook.link combines WebAssembly and the conda ecosystem to deliver scalable, serverless computing environments that run entirely in the browser.]]></description>
-            <link>https://prefix.dev/blog/serverless-scientific-computing-how-notebook-link-scales-without-backends</link>
-            <guid isPermaLink="true">https://prefix.dev/blog/serverless-scientific-computing-how-notebook-link-scales-without-backends</guid>
-            <dc:creator><![CDATA[Sylvain Corlay]]></dc:creator>
-            <pubDate>Fri, 27 Mar 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://quantstack.netimg/blogposts/resized-images/Notebook-Link-Prefix.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Faster Reads for Apache Parquet: Improving Integer Unpacking]]></title>
-            <description><![CDATA[By rewriting the SIMD optimizations of a critical low-level algorithm in Arrow C++, we have been able to deliver substantial speedups when reading Parquet data, up to 60% on some Arrow benchmarks with specific column encodings.]]></description>
-            <link>https://medium.com/@AntoineProuvost/faster-reads-for-apache-parquet-improving-integer-unpacking-f6e21ce49a85</link>
-            <guid isPermaLink="true">https://medium.com/@AntoineProuvost/faster-reads-for-apache-parquet-improving-integer-unpacking-f6e21ce49a85</guid>
-            <dc:creator><![CDATA[Antoine Prouvost]]></dc:creator>
-            <pubDate>Mon, 16 Mar 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://quantstack.netimg/blogposts/resized-images/Accelerating-Arrow.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Expanding Geospatial Workflows in JupyterGIS: STAC Browsing and Story Maps]]></title>
-            <description><![CDATA[We introduce two new JupyterGIS features: a STAC browser integrated directly into JupyterGIS, and a new Story Map feature, which makes it possible to combine maps and narrative content in a single, interactive view.]]></description>
-            <link>https://blog.jupyter.org/expanding-geospatial-workflows-in-jupytergis-stac-browsing-and-story-maps-7fb98eece82e</link>
-            <guid isPermaLink="true">https://blog.jupyter.org/expanding-geospatial-workflows-in-jupytergis-stac-browsing-and-story-maps-7fb98eece82e</guid>
-            <dc:creator><![CDATA[Gregory Mooney]]></dc:creator>
-            <pubDate>Thu, 19 Feb 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://quantstack.netimg/blogposts/resized-images/Story-Maps.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[JupyterLite Officially Joins Project Jupyter]]></title>
-            <description><![CDATA[We are thrilled to announce that JupyterLite is now an official part of Project Jupyter. This milestone marks a significant step forward for interactive computing in the browser and strengthens JupyterLite’s role within the Jupyter ecosystem.]]></description>
-            <link>https://blog.jupyter.org/jupyterlite-officially-joins-project-jupyter-77df24c8db80</link>
-            <guid isPermaLink="true">https://blog.jupyter.org/jupyterlite-officially-joins-project-jupyter-77df24c8db80</guid>
-            <dc:creator><![CDATA[Jérémy Tuloup, Sylvain Corlay, Fernando Pérez]]></dc:creator>
-            <pubDate>Thu, 12 Feb 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://quantstack.netimg/blogposts/resized-images/JupyterLite-Joins-Jupyter.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Instantly view Parquet files in JupyterLab with Arbalister]]></title>
-            <description><![CDATA[Arbalister is a JupyterLab extension that enables seamless viewing of many tabular file formats, including Parquet, CSV, Avro, ORC, and SQLite.]]></description>
-            <link>https://blog.jupyter.org/instantly-view-parquet-files-in-jupyterlab-with-arbalister-4799c28bbce7</link>
-            <guid isPermaLink="true">https://blog.jupyter.org/instantly-view-parquet-files-in-jupyterlab-with-arbalister-4799c28bbce7</guid>
-            <dc:creator><![CDATA[Antoine Prouvost]]></dc:creator>
-            <pubDate>Thu, 29 Jan 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://quantstack.netimg/blogposts/resized-images/Arbalister.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Introducing notebook.link: The Future of Notebook Sharing]]></title>
-            <description><![CDATA[We are excited to unveil notebook.link, a groundbreaking platform that simplifies sharing and running notebooks like never before.]]></description>
-            <link>https://medium.com/@QuantStack/introducing-notebook-link-the-future-of-notebook-sharing-5de900a97b4a</link>
-            <guid isPermaLink="true">https://medium.com/@QuantStack/introducing-notebook-link-the-future-of-notebook-sharing-5de900a97b4a</guid>
-            <dc:creator><![CDATA[QuantStack]]></dc:creator>
-            <pubDate>Thu, 22 Jan 2026 00:00:00 GMT</pubDate>
-            <enclosure url="https://quantstack.netimg/blogposts/resized-images/Introducing-Notebook-Link.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[JupyterLite 0.7 is released! 🎉]]></title>
-            <description><![CDATA[The new 0.7 release includes a number of new features, bug fixes, and enhancements. This release also brings significant improvements to the user experience and new customization options for JupyterLite deployments.]]></description>
-            <link>https://blog.jupyter.org/jupyterlite-0-7-is-released-67db4d1609ad</link>
-            <guid isPermaLink="true">https://blog.jupyter.org/jupyterlite-0-7-is-released-67db4d1609ad</guid>
-            <dc:creator><![CDATA[Jeremy Tuloup]]></dc:creator>
-            <pubDate>Thu, 04 Dec 2025 00:00:00 GMT</pubDate>
-            <enclosure url="https://quantstack.netimg/blogposts/resized-images/JupyterLite-07.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Teaching a Billion People to Code: How JupyterLite Is Scaling the Impossible]]></title>
-            <description><![CDATA[QuantStack, an “almost accidental startup,” is building a serverless distro of JupyterLab for Jupyter’s global adoption.]]></description>
-            <link>https://thenewstack.io/teaching-a-billion-people-to-code-how-jupyterlite-is-scaling-the-impossible/</link>
-            <guid isPermaLink="true">https://thenewstack.io/teaching-a-billion-people-to-code-how-jupyterlite-is-scaling-the-impossible/</guid>
-            <dc:creator><![CDATA[Michelle Gienow]]></dc:creator>
-            <pubDate>Mon, 01 Dec 2025 00:00:00 GMT</pubDate>
-            <enclosure url="https://quantstack.netimg/blogposts/resized-images/Teaching-a-Billion-People.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[JupyterLab 4.5 and Notebook 7.5 are available!]]></title>
-            <description><![CDATA[JupyterLab 4.5 has been released! This new minor release of JupyterLab includes 51 new features and enhancements, 81 bug fixes, 44 maintenance tasks and 38 documentation improvements.]]></description>
-            <link>https://blog.jupyter.org/jupyterlab-4-5-and-notebook-7-5-are-available-1bcd1fa19a47</link>
-            <guid isPermaLink="true">https://blog.jupyter.org/jupyterlab-4-5-and-notebook-7-5-are-available-1bcd1fa19a47</guid>
-            <dc:creator><![CDATA[Jeremy Tuloup]]></dc:creator>
-            <pubDate>Mon, 24 Nov 2025 00:00:00 GMT</pubDate>
-            <enclosure url="https://quantstack.netimg/blogposts/resized-images/JupyterLab-45.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[GNU Octave Meets JupyterLite: Compute Anywhere, Anytime!]]></title>
-            <description><![CDATA[We are thrilled to announce the newest member of our JupyterLite kernel ecosystem: Xeus-Octave. Xeus-Octave allows you to run GNU Octave code directly on your browser.]]></description>
-            <link>https://blog.jupyter.org/gnu-octave-meets-jupyterlite-compute-anywhere-anytime-8b033afbbcdc</link>
-            <guid isPermaLink="true">https://blog.jupyter.org/gnu-octave-meets-jupyterlite-compute-anywhere-anytime-8b033afbbcdc</guid>
-            <dc:creator><![CDATA[Isabel Paredes]]></dc:creator>
-            <pubDate>Thu, 16 Oct 2025 00:00:00 GMT</pubDate>
-            <enclosure url="https://quantstack.netimg/blogposts/resized-images/Octave-Lite.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[JupyterGIS breaks through to the next level]]></title>
-            <description><![CDATA[Launched in June 2024, JupyterGIS was introduced as a collaborative, web-based GIS environment built on the JupyterLab framework. Its objective is to bring QGIS-inspired workflows into the browser…]]></description>
-            <link>https://eo4society.esa.int/2025/10/16/jupytergis-breaks-through-to-the-next-level/</link>
-            <guid isPermaLink="true">https://eo4society.esa.int/2025/10/16/jupytergis-breaks-through-to-the-next-level/</guid>
-            <dc:creator><![CDATA[Martin Renou, Arjun Verma, Gregory Mooney, Sylvain Corlay]]></dc:creator>
-            <pubDate>Thu, 16 Oct 2025 00:00:00 GMT</pubDate>
-            <enclosure url="https://quantstack.netimg/blogposts/resized-images/JupyterGIS-Next-Level.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[Sovereign Tech Agency Invests in Apache Arrow’s Future with QuantStack]]></title>
-            <description><![CDATA[We are thrilled to announce that the Sovereign Tech Fund is providing critical funding to sustain and improve Apache Arrow, an essential open-source project in the modern data ecosystem.]]></description>
-            <link>https://medium.com/@QuantStack/sovereign-tech-agency-invests-in-apache-arrows-future-with-quantstack-d2f84c21c2cc</link>
-            <guid isPermaLink="true">https://medium.com/@QuantStack/sovereign-tech-agency-invests-in-apache-arrows-future-with-quantstack-d2f84c21c2cc</guid>
-            <dc:creator><![CDATA[Antoine Pitrou, Raúl Cumplido]]></dc:creator>
-            <pubDate>Tue, 07 Oct 2025 00:00:00 GMT</pubDate>
-            <enclosure url="https://quantstack.netimg/blogposts/resized-images/STF-Arrow.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[From Linux Parties to Global Impact: An Interview with Sylvain Corlay, Founder of QuantStack]]></title>
-            <description><![CDATA[In today’s article, we had the chance to speak with Sylvain Corlay, long-time contributor of the Jupyter project, used by millions of people worldwide, and CEO-founder of QuantStack, an open-source development company employing around thirty people.]]></description>
-            <link>https://www.open-source-ward.com/from-linux-parties-to-global-impact-an-interview-with-sylvain-corlay-founder-of-quantstack/</link>
-            <guid isPermaLink="true">https://www.open-source-ward.com/from-linux-parties-to-global-impact-an-interview-with-sylvain-corlay-founder-of-quantstack/</guid>
-            <dc:creator><![CDATA[Sylvain Corlay, Arthur Vervaet]]></dc:creator>
-            <pubDate>Thu, 18 Sep 2025 00:00:00 GMT</pubDate>
-            <enclosure url="https://quantstack.netimg/blogposts/resized-images/An-Interview-with-Sylvain-Corlay.png" length="0" type="image/png"/>
-        </item>
-        <item>
-            <title><![CDATA[A Year in Review: QuantStack’s Contributions to Apache Arrow]]></title>
-            <description><![CDATA[Since November 2024, QuantStack has been involved in the maintenance and development of Apache Arrow. We have a team of several engineers working…]]></description>
-            <link>https://medium.com/@QuantStack/a-year-in-review-quantstacks-contributions-to-apache-arrow-7eba38acbcf2</link>
-            <guid isPermaLink="true">https://medium.com/@QuantStack/a-year-in-review-quantstacks-contributions-to-apache-arrow-7eba38acbcf2</guid>
-            <dc:creator><![CDATA[Antoine Pitrou, Raúl Cumplido]]></dc:creator>
-            <pubDate>Tue, 02 Sep 2025 00:00:00 GMT</pubDate>
-            <enclosure url="https://quantstack.netimg/blogposts/resized-images/Arrow-a-Year-in-Review.png" length="0" type="image/png"/>
         </item>
     </channel>
 </rss>

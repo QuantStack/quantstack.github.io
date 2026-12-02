@@ -5,9 +5,7 @@ import AnastasiiaAvatarUrl from "@site/static/img/avatars/Anastasiia.png";
 import AndreasMD from "@site/src/pages/about/Team/Andreas.md";
 import AndreasAvatarUrl from "@site/static/img/avatars/Andreas.png";
 import AntoineMD from "@site/src/pages/about/Team/Antoine.md";
-import AntoineAvatarUrl from "@site/static/img/avatars/Antoine2.png";
-import AntoinePrvMD from "@site/src/pages/about/Team/AntoinePrv.md";
-import AntoinePrvAvatarUrl from "@site/static/img/avatars/AntoinePrv.png";
+import AntoineAvatarUrl from "@site/static/img/avatars/Antoine.png";
 import AnutoshMD from "@site/src/pages/about/Team/Anutosh.md";
 import AnutoshAvatarUrl from "@site/static/img/avatars/Anutosh.png";
 import ArjunMD from "@site/src/pages/about/Team/Arjun.md";
@@ -50,12 +48,8 @@ import OlivierMD from "@site/src/pages/about/Team/Olivier.md";
 import OlivierAvatarUrl from "@site/static/img/avatars/Olivier.png";
 import RaulMD from "@site/src/pages/about/Team/Raul.md";
 import RaulAvatarUrl from "@site/static/img/avatars/Raul.png";
-import RomainMD from "@site/src/pages/about/Team/Romain.md";
-import RomainAvatarUrl from "@site/static/img/avatars/Romain.png";
 import SandrineMD from "@site/src/pages/about/Team/Sandrine.md";
 import SandrineAvatarUrl from "@site/static/img/avatars/Sandrine.png";
-import SergeMD from "@site/src/pages/about/Team/Serge.md";
-import SergeAvatarUrl from "@site/static/img/avatars/Serge.png";
 import SylvainMD from "@site/src/pages/about/Team/Sylvain.md";
 import SylvainAvatarUrl from "@site/static/img/avatars/Sylvain.png";
 import ThorstenMD from "@site/src/pages/about/Team/Thorsten.md";
@@ -338,21 +332,6 @@ export const teams = {
       BioComponent: RaulMD,
     },
     {
-      completeName: "Antoine Prouvost",
-      pageName: "AntoineProuvost",
-      position: " Scientific Software Developer",
-      GitHubLink: "https://github.com/AntoinePrv",
-      LinkedInLink: "https://www.linkedin.com/in/antoine-prouvost-0667b6a4/",
-      BlueskyLink: "https://bsky.app/profile/antoineprv.bsky.social",
-      MastodonLink: "",
-      GitHubName: "@AntoinePrv",
-      avatarUrl: AntoinePrvAvatarUrl,
-      distinctionTitle: [],
-      distinctionLink: [],
-      subTeamName: "coreTeam",
-      BioComponent: AntoinePrvMD,
-    },
-    {
       completeName: "Yahia Heni",
       pageName: "YahiaHeni",
       position: "Scientific Software Developer",
@@ -394,36 +373,6 @@ export const teams = {
       distinctionLink: ["https://jupyter.org/about#distinguished-contributors"],
       subTeamName: "QSCollaboratorsTeam",
       BioComponent: JohanMD,
-    },
-    {
-      completeName: "Serge Guelton",
-      pageName: "SergeGuelton",
-      position: "Scientific Software Developer",
-      GitHubLink: "https://github.com/serge-sans-paille",
-      LinkedInLink: "",
-      BlueskyLink: "",
-      MastodonLink: "",
-      GitHubName: "@serge-sans-paille",
-      avatarUrl: SergeAvatarUrl,
-      distinctionTitle: [],
-      distinctionLink: [],
-      subTeamName: "QSCollaboratorsTeam",
-      BioComponent: SergeMD,
-    },
-    {
-      completeName: "Romain Menegaux",
-      pageName: "RomainMenegaux",
-      position: "Scientific Software Developer",
-      GitHubLink: "https://github.com/rmenegaux",
-      LinkedInLink: "https://www.linkedin.com/in/romain-menegaux-88a147134/",
-      BlueskyLink: "",
-      MastodonLink: "",
-      GitHubName: "@trmenegaux",
-      avatarUrl: RomainAvatarUrl,
-      distinctionTitle: [],
-      distinctionLink: [],
-      subTeamName: "QSCollaboratorsTeam",
-      BioComponent: RomainMD,
     },
     {
       completeName: "Antoine Pitrou",
