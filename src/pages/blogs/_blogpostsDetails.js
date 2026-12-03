@@ -3,6 +3,15 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.blogpostsDetails = void 0;
 exports.blogpostsDetails = [
     {
+        url: "https://notebook.link/blog/pi-coding-agent",
+        title: "Pi: A Coding Agent in the JupyterLite Terminal",
+        image: "/img/blogposts/resized-images/Pi-Coding-Agent.png",
+        summary: "Pi is now available in the JupyterLite terminal of Notebook.link. It runs entirely in the web browser, next to your notebooks, without any server or container to set up. Just open a terminal and type pi!",
+        date: "2026-12-03",
+        authors: "Jeremy Tuloup, Trung Le",
+        imageID: "blogpost-image-172"
+    },
+    {
         url: "https://notebook.link/blog/git2cpp/",
         title: "Git in the JupyterLite Terminal",
         image: "/img/blogposts/resized-images/Git2Cpp.png",
