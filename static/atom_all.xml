@@ -2,13 +2,159 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id/>
     <title>All blog posts featured by QuantStack team</title>
-<<<<<<< HEAD
-    <updated>2026-07-10T11:54:34.500Z</updated>
-=======
-    <updated>2026-08-07T10:17:06.991Z</updated>
->>>>>>> 8280fd0 (Add new jupyter distinguished contributors.)
+    <updated>2026-12-02T09:34:35.373Z</updated>
     <generator>https://github.com/jpmonette/feed</generator>
     <subtitle>Atom feed for QuantStack website blog page</subtitle>
+    <entry>
+        <title type="html"><![CDATA[Git in the JupyterLite Terminal]]></title>
+        <id>https://notebook.link/blog/git2cpp/</id>
+        <link href="https://notebook.link/blog/git2cpp/"/>
+        <updated>2026-11-30T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="/img/blogposts/resized-images/Git2Cpp.png" alt="Image for Git in the JupyterLite Terminal" style="max-width:100%; height:auto;" /><p>git2cpp, a git CLI compiled to WebAssembly, brings clone, branch, commit and push to the JupyterLite terminal, entirely in the browser.</p>]]></content>
+        <author>
+            <name>Ian Thomas, Sandrine Pataut, Johan Mabille</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Train in Your Tab: PyTorch, JAX and ML Compilers in the Browser]]></title>
+        <id>https://notebook.link/blog/train-in-your-tab/</id>
+        <link href="https://notebook.link/blog/train-in-your-tab/"/>
+        <updated>2026-11-23T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="/img/blogposts/resized-images/TorchWASM.png" alt="Image for Train in Your Tab: PyTorch, JAX and ML Compilers in the Browser" style="max-width:100%; height:auto;" /><p>Train ML models right in your browser tab, no install, no GPU cluster, no setup: just open a link and run.</p>]]></content>
+        <author>
+            <name>Anutosh Bhat</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Learning with Robots in Jupyter]]></title>
+        <id>https://notebook.link/blog/learning-with-robots-in-jupyter/</id>
+        <link href="https://notebook.link/blog/learning-with-robots-in-jupyter/"/>
+        <updated>2026-11-06T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="/img/blogposts/resized-images/MoveHub.png" alt="Image for Learning with Robots in Jupyter" style="max-width:100%; height:auto;" /><p>What could be more rewarding for an aspiring programmer than watching their code come to life in a robot?</p>]]></content>
+        <author>
+            <name>Florence Haudin, Sylvain Corlay</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[When Parquet Levels Are Bitmaps]]></title>
+        <id>https://medium.com/@AntoineProuvost/when-parquet-levels-are-bitmaps-d8a00320abb5</id>
+        <link href="https://medium.com/@AntoineProuvost/when-parquet-levels-are-bitmaps-d8a00320abb5"/>
+        <updated>2026-10-30T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="/img/blogposts/resized-images/Parquet-Bitmaps.png" alt="Image for When Parquet Levels Are Bitmaps" style="max-width:100%; height:auto;" /><p>The next release of Apache Arrow C++ and PyArrow will see up to 20% speedup in reading whole Parquet files thanks to an optimization of flat optional column decoding.</p>]]></content>
+        <author>
+            <name>Antoine Prouvost</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dyno and Dyno Lab: Macroeconomic Models on Notebook.link]]></title>
+        <id>https://notebook.link/blog/dyno-in-the-browser</id>
+        <link href="https://notebook.link/blog/dyno-in-the-browser"/>
+        <updated>2026-10-15T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="/img/blogposts/resized-images/DynoLite.png" alt="Image for Dyno and Dyno Lab: Macroeconomic Models on Notebook.link" style="max-width:100%; height:auto;" /><p>With Notebook.link Dyno can now be used without installing anything at all.</p>]]></content>
+        <author>
+            <name>Pablo Winant</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Notebook.link News — October 2026]]></title>
+        <id>https://notebook.link/blog/news-october-2026</id>
+        <link href="https://notebook.link/blog/news-october-2026"/>
+        <updated>2026-10-12T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="/img/blogposts/resized-images/PyEmscripten.png" alt="Image for Notebook.link News — October 2026" style="max-width:100%; height:auto;" /><p>We have been working on making the Notebook.link JupyterLite experience faster, more powerful, and easier to use.</p>]]></content>
+        <author>
+            <name>QuantStack</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Static Shiny Dashboards in the Browser with Emscripten-Forge]]></title>
+        <id>https://emscripten-forge.org/blog/posts/r_shiny.html</id>
+        <link href="https://emscripten-forge.org/blog/posts/r_shiny.html"/>
+        <updated>2026-10-09T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="/img/blogposts/resized-images/Shiny-Emscripten.png" alt="Image for Static Shiny Dashboards in the Browser with Emscripten-Forge" style="max-width:100%; height:auto;" /><p>We are excited to announce the integration of Shiny with emscripten-forge, enabling fully-static Shiny dashboards that run entirely in the browser!</p>]]></content>
+        <author>
+            <name>Isabel Paredes</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mixed R and Python workflows in the browser with Emscripten-Forge]]></title>
+        <id>https://emscripten-forge.org/blog/posts/reticulate.html</id>
+        <link href="https://emscripten-forge.org/blog/posts/reticulate.html"/>
+        <updated>2026-10-07T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="/img/blogposts/resized-images/Reticulate.png" alt="Image for Mixed R and Python workflows in the browser with Emscripten-Forge" style="max-width:100%; height:auto;" /><p>Today, we are thrilled to announce that the Reticulate R package is available in emscripten-forge, enabling users to call Python from R.</p>]]></content>
+        <author>
+            <name>Thorsten Beier</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Jupyter @ Compute! Paris 2026]]></title>
+        <id>https://blog.jupyter.org/posts/2026/jupyter-compute-paris-2026/</id>
+        <link href="https://blog.jupyter.org/posts/2026/jupyter-compute-paris-2026/"/>
+        <updated>2026-10-05T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="/img/blogposts/resized-images/Compute-Paris.png" alt="Image for Jupyter @ Compute! Paris 2026" style="max-width:100%; height:auto;" /><p>Jupyter Takes Center Stage at Compute! Paris, Nov 25-26, 2026</p>]]></content>
+        <author>
+            <name>Sylvain Corlay</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[From Punch Cards to the Browser: Fortran Comes to JupyterLite]]></title>
+        <id>https://blog.jupyter.org/posts/2026/from-punch-cards-to-the-browser-fortran-comes-to-jupyterlite/</id>
+        <link href="https://blog.jupyter.org/posts/2026/from-punch-cards-to-the-browser-fortran-comes-to-jupyterlite/"/>
+        <updated>2026-10-01T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="/img/blogposts/resized-images/Punch-Card.png" alt="Image for From Punch Cards to the Browser: Fortran Comes to JupyterLite" style="max-width:100%; height:auto;" /><p>The LFortran kernel now runs entirely in your browser, with no installation and no server.</p>]]></content>
+        <author>
+            <name>Anutosh Bhat, Ondřej Čertík</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The last mile of a long road: faster NumPy in the browser]]></title>
+        <id>https://notebook.link/blog/the-last-mile-faster-numpy</id>
+        <link href="https://notebook.link/blog/the-last-mile-faster-numpy"/>
+        <updated>2026-09-15T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="/img/blogposts/resized-images/Emscripten-Forge.png" alt="Image for The last mile of a long road: faster NumPy in the browser" style="max-width:100%; height:auto;" /><p>For a long time, running NumPy in the browser meant running it without an accelerated BLAS. Matrix multiplications fell back to plain loops (portable, but blind to cache and SIMD). That just changed. The Emscripten-forge NumPy package now links OpenBLAS in WebAssembly.</p>]]></content>
+        <author>
+            <name>Julien Jerphanion, Ian Thomas, Matthias Meschede</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Welcoming Pablo Winant as Scientific Advisor at QuantStack]]></title>
+        <id>/blogs/Pablo-Winant-Scientific-Advisor</id>
+        <link href="/blogs/Pablo-Winant-Scientific-Advisor"/>
+        <updated>2026-09-04T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="/img/blogposts/resized-images/Pablo-Advisor.png" alt="Image for Welcoming Pablo Winant as Scientific Advisor at QuantStack" style="max-width:100%; height:auto;" /><p>We are thrilled to welcome Pablo Winant to QuantStack as a Scientific Advisor. Pablo joins us part-time while on a sabbatical year from his roles as a Professor at ESCP Business School and École Polytechnique.</p>]]></content>
+        <author>
+            <name>Sylvain Corlay</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Robotics Workbench for JupyterCAD]]></title>
+        <id>https://blog.jupyter.org/a-robotics-workbench-for-jupytercad-6eb498a22178</id>
+        <link href="https://blog.jupyter.org/a-robotics-workbench-for-jupytercad-6eb498a22178"/>
+        <updated>2026-09-02T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="/img/blogposts/resized-images/Robotics-Workbench.png" alt="Image for A Robotics Workbench for JupyterCAD" style="max-width:100%; height:auto;" /><p>By leveraging JupyterCAD and JupyterLite, the entire toolchain from parametric CAD design to kinematic description is delivered as instant, zero-install workspace in the browser.</p>]]></content>
+        <author>
+            <name>Yahia Heni</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A Decade of Open Source at QuantStack]]></title>
+        <id>/blogs/Decade-of-Open-Source</id>
+        <link href="/blogs/Decade-of-Open-Source"/>
+        <updated>2026-08-17T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="/img/blogposts/resized-images/Decade-QuantStack.png" alt="Image for A Decade of Open Source at QuantStack" style="max-width:100%; height:auto;" /><p>Ten years ago, I founded QuantStack on a conviction: that we could build a sustainable business by supporting world-class open-source software to advance science. It was a bold bet. We had no outside funding, no guarantees—just the belief that…</p>]]></content>
+        <author>
+            <name>Sylvain Corlay</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Numba in the Browser: Unlocking a New Scientific Python Stack in JupyterLite]]></title>
+        <id>https://notebook.link/blog/numba-in-the-browser</id>
+        <link href="https://notebook.link/blog/numba-in-the-browser"/>
+        <updated>2026-08-11T00:00:00.000Z</updated>
+        <content type="html"><![CDATA[<img src="/img/blogposts/resized-images/Numba-Browser.png" alt="Image for Numba in the Browser: Unlocking a New Scientific Python Stack in JupyterLite" style="max-width:100%; height:auto;" /><p>Today, we are excited to share the first working version of the Numba JIT compiler running entirely in the browser with JupyterLite and emscripten-forge!</p>]]></content>
+        <author>
+            <name>Anutosh Bhat</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[JupyterLite 0.8 is released! 🎉]]></title>
         <id>https://blog.jupyter.org/jupyterlite-0-8-is-released-0c89c4200f79</id>
