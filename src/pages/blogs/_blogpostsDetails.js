@@ -3,6 +3,15 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.blogpostsDetails = void 0;
 exports.blogpostsDetails = [
     {
+        url: "https://notebook.link/blog/ai-in-notebook-link",
+        title: "AI in Notebook.link: Your Assistant, Your Model, Your Key",
+        image: "/img/blogposts/resized-images/AI-in-notebook-link.png",
+        summary: "Notebook.link runs Jupyter entirely in your browser. Over the past months, we have brought the same idea to AI: an assistant that lives next to your notebooks, works with your kernels and your files.",
+        date: "2026-12-16",
+        authors: "Trung Le",
+        imageID: "blogpost-image-173"
+    },
+    {
         url: "https://notebook.link/blog/pi-coding-agent",
         title: "Pi: A Coding Agent in the JupyterLite Terminal",
         image: "/img/blogposts/resized-images/Pi-Coding-Agent.png",
