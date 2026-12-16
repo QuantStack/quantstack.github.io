@@ -110,8 +110,8 @@ export default function Footer() {
           <br />
           <small>
             QuantStack® is a registered trademark of QuantStack SAS in the
-            United States, the European Union, France, the United Kingdom and
-            under the Madrid international system.
+            United States, the European Union, France, the United Kingdom, India,
+            and Japan.
           </small>
         </div>
       </div>
