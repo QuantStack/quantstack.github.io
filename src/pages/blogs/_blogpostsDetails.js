@@ -3,6 +3,15 @@ Object.defineProperty(exports, "__esModule", { value: true });
 exports.blogpostsDetails = void 0;
 exports.blogpostsDetails = [
     {
+        url: "https://emscripten-forge.org/blog/posts/fun_with_forge.html",
+        title: "Fun with Forge",
+        image: "/img/blogposts/resized-images/Fun-with-Forge.png",
+        summary: "This post is about Python outside of JupyterLite: in a plain web page, in a web worker, in a game, in a reinforcement learning demo that uses pytorch. Most of the examples below can be started right here in the post.",
+        date: "2026-12-17",
+        authors: "Thorsten Beier",
+        imageID: "blogpost-image-174"
+    },
+    {
         url: "https://notebook.link/blog/ai-in-notebook-link",
         title: "AI in Notebook.link: Your Assistant, Your Model, Your Key",
         image: "/img/blogposts/resized-images/AI-in-notebook-link.png",
