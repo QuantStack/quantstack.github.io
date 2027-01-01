@@ -1,3 +1,4 @@
+import BrowserOnly from "@docusaurus/BrowserOnly";
 import Link from "@docusaurus/Link";
 import styles from "./styles.module.css";
 import GHPicture from "@site/static/img/socialmedias/GH.svg";
@@ -106,7 +107,9 @@ export default function Footer() {
 
       <div className={"row flex-full-centered"}>
         <div className={styles.copyright_container}>
-          Copyright © 2026 · QuantStack
+          Copyright ©{" "}
+          <BrowserOnly>{() => `${new Date().getFullYear()} · `}</BrowserOnly>
+          QuantStack
           <br />
           <small>
             QuantStack® is a registered trademark of QuantStack SAS in the
